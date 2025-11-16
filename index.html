@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>هداياك - صمم هدايا فريدة من نوعها</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&amp;family=Noto+Sans+Arabic:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    
+    <!-- Tailwind CSS Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e27c60",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#201512",
+                        "brand-off-white": "#FAF9F6",
+                        "brand-cream": "#FFF8E7",
+                        "brand-terracotta": "#E27D60",
+                        "brand-sage": "#A8CABA",
+                        "brand-pale-beige": "#FDF6E3",
+                        "brand-light-sage": "#F0F7F4",
+                        "brand-dark-gray": "#4A4A4A"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"],
+                        "heading-ar": ["Cairo", "sans-serif"],
+                        "body-ar": ["Noto Sans Arabic", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body class="bg-brand-off-white text-brand-dark-gray font-body-ar">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="flex flex-1 justify-center">
+                <div class=" flex flex-col w-full  flex-1">
+
+                    <!-- Header -->
+                    <header
+                        class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-brand-sage/30 px-6 md:px-10 py-3 bg-brand-off-white/90 backdrop-blur-md shadow-sm">
+                        <div class="flex items-center gap-4 text-brand-dark-gray">
+                            <div class="size-10 text-brand-terracotta">
+                                <img src="assets/logo.png" alt="هداياك" class="w-full h-full object-contain" />
+                            </div>
+                            <h2
+                                class="text-brand-dark-gray text-xl font-bold font-heading-ar leading-tight tracking-[-0.015em]">
+                                هداياك</h2>
+                        </div>
+                        <div class="hidden md:flex flex-1 justify-end gap-8">
+                            <nav class="flex items-center gap-9">
+                                <a class="text-brand-dark-gray text-base font-medium leading-normal hover:text-brand-terracotta transition-colors"
+                                    href="#best-sellers">الأكثر مبيعًا</a>
+                                <a class="text-brand-dark-gray text-base font-medium leading-normal hover:text-brand-terracotta transition-colors"
+                                    href="#design-gift">صمم هديتك</a>
+                                <a class="text-brand-dark-gray text-base font-medium leading-normal hover:text-brand-terracotta transition-colors"
+                                    href="#reviews">آراء العملاء</a>
+                            </nav>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-brand-terracotta text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+                                <span class="truncate">اطلب الآن</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main class="max-w-6xl mx-auto flex flex-col gap-12 md:gap-20 py-10 px-4 md:px-6 mt-16">                        
+                        <!-- Hero Section -->
+                        <div class="@container">
+                            <div class="@[480px]:px-4">
+                                <div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-center justify-center p-6 text-center"
+                                    data-alt="A collection of beautifully arranged personalized handmade gifts including mugs, tote bags, and accessories on a rustic wooden table."
+                                    style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDTncMxMLuxn8u84JEL2Gj7Qs93dTXzP3IRe0qnCrxck7-tghjh-IaYHf6Z37c4RT_fFLrp2xZ3_dIfdTLY8pF1GHqiEnZjFbtI0wBtqv1vQdq-Z8EttzEUnOQDCtpDO0I4C0j7TDEZtx4ntmBdzubkV5LLoIhMpxHUdD5PswFQOOtXjoyoGzrNXt8V1aO630SwEmo6h-ybAFBv_cDgKrWI_TvZPgumtlOr5_JQ5jSZxJBSqrjNAAYN6pVwPZSHbClI6LhysVF-ii3P");'>
+                                    <div class="flex flex-col gap-4">
+                                        <h1
+                                            class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            هداياك بإيدك.. صممها دلوقتي!</h1>
+                                        <h2
+                                            class="text-white/90 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal max-w-2xl mx-auto">
+                                            هدايا حرفية مخصصة زي الكوبايات والشنط اللي تعبر عن شخصيتك. عرض خاص: خصم 20%
+                                            على أول طلب!</h2>
+                                    </div>
+                                    <button
+                                        class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 @[480px]:h-14 @[480px]:px-8 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] @[480px]:text-lg hover:opacity-90 transition-opacity">
+                                        <span class="truncate">اطلب دلوقتي</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Best Sellers Section -->
+                        <section class="px-4 md:px-6" id="best-sellers">
+                            <h2
+                                class="text-brand-dark-gray text-3xl font-bold font-heading-ar leading-tight tracking-[-0.015em] px-4 pb-6 pt-5 text-center">
+                                الأكثر مبيعًا</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                                <div
+                                    class="flex flex-col gap-3 pb-3 bg-brand-pale-beige rounded-xl overflow-hidden border border-brand-sage/30 transition-shadow hover:shadow-lg">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover"
+                                        style='background-image: url("assets/product1.jpg");'>
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2">
+                                        <p class="text-brand-dark-gray text-lg font-bold leading-normal">كوباية مخصصة
+                                        </p>
+                                        <p class="text-brand-dark-gray/70 text-base font-normal leading-normal">150 جنيه
+                                        </p>
+                                        <button
+                                            class="w-full mt-2 cursor-pointer rounded-lg h-10 px-4 bg-brand-terracotta text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">اطلب
+                                            دلوقتي</button>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-3 pb-3 bg-brand-pale-beige rounded-xl overflow-hidden border border-brand-sage/30 transition-shadow hover:shadow-lg">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover"
+                                        style='background-image: url("assets/product2.jpg");'>
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2">
+                                        <p class="text-brand-dark-gray text-lg font-bold leading-normal">شنطة قماش
+                                            مطبوعة</p>
+                                        <p class="text-brand-dark-gray/70 text-base font-normal leading-normal">200 جنيه
+                                        </p>
+                                        <button
+                                            class="w-full mt-2 cursor-pointer rounded-lg h-10 px-4 bg-brand-terracotta text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">اطلب
+                                            دلوقتي</button>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-3 pb-3 bg-brand-pale-beige rounded-xl overflow-hidden border border-brand-sage/30 transition-shadow hover:shadow-lg">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover"
+                                        style='background-image: url("assets/product3.jpg");'>
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2">
+                                        <p class="text-brand-dark-gray text-lg font-bold leading-normal">زجاجة مياه
+                                            بالاسم</p>
+                                        <p class="text-brand-dark-gray/70 text-base font-normal leading-normal">180 جنيه
+                                        </p>
+                                        <button
+                                            class="w-full mt-2 cursor-pointer rounded-lg h-10 px-4 bg-brand-terracotta text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">اطلب
+                                            دلوقتي</button>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-3 pb-3 bg-brand-pale-beige rounded-xl overflow-hidden border border-brand-sage/30 transition-shadow hover:shadow-lg">
+                                    <div class="w-full bg-center bg-no-repeat aspect-square bg-cover"
+                                        style='background-image: url("assets/product4.jpg");'>
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2">
+                                        <p class="text-brand-dark-gray text-lg font-bold leading-normal">ميدالية مفاتيح
+                                            بصورة</p>
+                                        <p class="text-brand-dark-gray/70 text-base font-normal leading-normal">120 جنيه
+                                        </p>
+                                        <button
+                                            class="w-full mt-2 cursor-pointer rounded-lg h-10 px-4 bg-brand-terracotta text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">اطلب
+                                            دلوقتي</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Customer Reviews Section -->
+                        <section class="px-4 md:px-6 py-20" id="reviews">
+                            <h2
+                                class="text-brand-dark-gray text-3xl font-bold font-heading-ar leading-tight tracking-[-0.015em] px-4 pb-8 pt-5 text-center">
+                                آراء عملاء سعيدين</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="flex flex-col gap-5 p-8 bg-brand-light-sage rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-brand-sage/20">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="صورة عميلة سعيدة" class="w-16 h-16 rounded-full object-cover border-2 border-brand-sage/30"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlIFSM6V981Z0dQFed4hQ1Nwg7fzJifT536JVOg2UrrkOdlctLNx--VI8r0Ta4Rl1n5XzaTzjkW05mIkoSnjHQz28Lpz55wcl5l-FOBFIyKnin6UBvlGpAyUA7nGD5q4HL10UEGERBDjhUDVBSXby4aqY5r8aDog5OVkVmdGRUXY0KA85ey_Se6hDDkJhsXTBKUlHhacYNIxKzmEoR-uV8zzHmH5NFZvteMRfRJRzNjEt8ZOrWiVLMMgee8V_nRmeNZ66OeAOoDYfn" />
+                                        <div class="flex-1">
+                                            <p class="font-bold text-lg text-brand-dark-gray mb-1">نورهان السيد</p>
+                                            <div class="flex gap-0.5 text-yellow-500">
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-dark-gray/90 leading-relaxed text-base">"بجد الشغل تحفة والخامات ممتازة.
+                                        طلبت كوباية عليها اسم صاحبتي وعجبتها أوي. شكرًا هداياك!"</p>
+                                </div>
+                                <div class="flex flex-col gap-5 p-8 bg-brand-light-sage rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-brand-sage/20">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="صورة عميل سعيد" class="w-16 h-16 rounded-full object-cover border-2 border-brand-sage/30"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcBHAzPgwFYo5pa-iJfReGgjzOmQqRa5h6erxNZh8cdAgoldVruwOgXHxukH9DbLK0UQI9Gge3O-wYXAE0KLv3Ld82Y1TQ6ezAZOiqEG4VwoG51yOu20vMR5KX3nGqIkdDeSbbmsK_-sWge0_GEnNi81-Ammtw0s_Q5KXPWH92YgvrNwkYguol7KOdsUhUhscLWhhgIDayItUTPcxZQSMsL-CvyNrJwXozsvmzK6y5k9kPZBDLurUnz22-Pbvpg1HFnzAgFx3Hnj__" />
+                                        <div class="flex-1">
+                                            <p class="font-bold text-lg text-brand-dark-gray mb-1">كريم محمود</p>
+                                            <div class="flex gap-0.5 text-yellow-500">
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-dark-gray/90 leading-relaxed text-base">"التعامل محترم جدًا والطلب وصل في
+                                        معاده بالظبط. الكواليتي أعلى من اللي توقعته. أكيد هطلب تاني."</p>
+                                </div>
+                                <div class="flex flex-col gap-5 p-8 bg-brand-light-sage rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-brand-sage/20">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="صورة عميلة سعيدة" class="w-16 h-16 rounded-full object-cover border-2 border-brand-sage/30"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMBCkVg-g0YRiw3ZJV44VI8vINdBZCnX4KqApGdWe5m2MJRs3vMU5ijktuaE2Js7IeiqTbFVwS1-A1lSF7X-gVObmzB6YNdQKOcvl0gsSbx7oJIElxUB_bnoz2IXDSCfP48qrW-6y2ZcSV3Jou7ShVJ5Pq0GMjvA19E7X7HwCPJlHITy9KyNm5Ye1HcJCV3zBZO1S__3_Fq8pSo-8JrLMqq32e3J05zNsnHtnbY2_rYU6QFnq41hghOShevUIBaJZQ_mBpjHWn74BS" />
+                                        <div class="flex-1">
+                                            <p class="font-bold text-lg text-brand-dark-gray mb-1">فاطمة علي</p>
+                                            <div class="flex gap-0.5 text-yellow-500">
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star</span>
+                                                <span class="material-symbols-outlined text-lg">star_half</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="text-brand-dark-gray/90 leading-relaxed text-base">"فكرة تصميم هديتك بنفسك دي عظيمة!
+                                        الشنطة اللي عملتها طلعت زي ما تخيلتها بالظبط. مبسوطة جدًا بالتجربة."</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Design Your Gift Section -->
+                        <section class="px-4 md:px-6" id="design-gift">
+                            <div class="bg-brand-pale-beige p-6 md:p-10 rounded-xl border border-brand-sage/30">
+                                <h2
+                                    class="text-brand-dark-gray text-3xl font-bold font-heading-ar leading-tight tracking-[-0.015em] pb-6 text-center">
+                                    صمم هديتك الخاصة</h2>
+                                <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="product-select">اختار المنتج</label>
+                                        <select
+                                            class="w-full rounded-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white"
+                                            id="product-select">
+                                            <option>كوباية</option>
+                                            <option>شنطة قماش</option>
+                                            <option>زجاجة مياه</option>
+                                            <option>ميدالية مفاتيح</option>
+                                        </select>
+                                    </div>
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="quantity">الكمية</label>
+                                        <input
+                                            class="w-full rounded-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white"
+                                            id="quantity" type="number" value="1" />
+                                    </div>
+                                    <div class="flex flex-col gap-2 md:col-span-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="custom-text">النص المراد طباعته</label>
+                                        <textarea
+                                            class="w-full rounded-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white"
+                                            id="custom-text" placeholder="اكتب الاسم أو الجملة هنا..."
+                                            rows="3"></textarea>
+                                    </div>
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="color-picker">اختار اللون</label>
+                                        <input class="w-full h-10 rounded-lg border-brand-sage/50 p-1 bg-white"
+                                            id="color-picker" type="color" value="#e27d60" />
+                                    </div>
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="image-upload">ارفع صورة (اختياري)</label>
+                                        <input
+                                            class="w-full text-sm text-brand-dark-gray/80 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-brand-sage/20 file:text-brand-dark-gray hover:file:bg-brand-sage/30 cursor-pointer"
+                                            id="image-upload" type="file" />
+                                    </div>
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="customer-name">الاسم</label>
+                                        <input
+                                            class="w-full rounded-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white"
+                                            id="customer-name" placeholder="اسمك بالكامل" type="text" />
+                                    </div>
+                                    <div class="flex flex-col gap-2">
+                                        <label class="text-sm font-medium text-brand-dark-gray/80"
+                                            for="customer-phone">رقم الموبايل</label>
+                                        <input
+                                            class="w-full rounded-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white"
+                                            id="customer-phone" placeholder="01xxxxxxxxx" type="tel" />
+                                    </div>
+                                    <div class="md:col-span-2 text-center mt-4">
+                                        <button
+                                            class="w-full md:w-auto min-w-[120px] cursor-pointer rounded-lg h-12 px-8 bg-brand-sage text-white text-lg font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity"
+                                            type="submit">أرسل الطلب</button>
+                                        <p class="text-xs text-brand-dark-gray/60 mt-2">هنرد عليك في خلال 24 ساعة لتأكيد
+                                            الطلب!</p>
+                                    </div>
+                                </form>
+                            </div>
+                        </section>
+
+                    </main>
+                    <footer class="bg-brand-cream mt-10 w-full">
+                        <div class="max-w-6xl mx-auto px-6 py-10">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                                <div class="flex flex-col items-center md:items-start gap-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="size-8 text-brand-terracotta">
+                                            <img src="assets/logo.png" alt="هداياك" class="w-full h-full object-contain" />
+                                        </div>
+                                        <h2 class="text-brand-dark-gray text-2xl font-bold font-heading-ar">هداياك</h2>
+                                    </div>
+                                    <p class="text-center md:text-right text-brand-dark-gray/80">هدايا مصنوعة بحب، مخصوص
+                                        عشانك.</p>
+                                </div>
+                                <div class="flex flex-col items-center md:items-start gap-3">
+                                    <h3 class="font-bold text-lg text-brand-dark-gray">تواصل معنا</h3>
+                                    <a class="text-brand-dark-gray/80 hover:text-brand-terracotta"
+                                        href="mailto:contact@hadayak.com">contact@hadayak.com</a>
+                                    <a class="text-brand-dark-gray/80 hover:text-brand-terracotta ltr-text" dir="ltr"
+                                        href="tel:+201234567890">+20 123 456 7890</a>
+                                </div>
+                                <div class="flex flex-col items-center md:items-start gap-4">
+                                    <h3 class="font-bold text-lg text-brand-dark-gray">اشترك لعروض خاصة</h3>
+                                    <form class="flex w-full max-w-sm">
+                                        <input
+                                            class="flex-grow rounded-r-lg border-brand-sage/50 focus:border-brand-sage focus:ring-brand-sage bg-white border-l-0"
+                                            placeholder="بريدك الإلكتروني" type="email" />
+                                        <button class="bg-brand-sage text-white px-4 rounded-l-lg hover:bg-opacity-90"
+                                            type="submit">اشترك</button>
+                                    </form>
+                                </div>
+                            </div>
+                            <div
+                                class="border-t border-brand-sage/30 mt-8 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-brand-dark-gray/70 gap-4">
+                                <p>© 2024 هداياك. كل الحقوق محفوظة.</p>
+                                <div class="flex gap-4">
+                                    <a class="hover:text-brand-terracotta" href="#">معلومات عنا</a>
+                                    <a class="hover:text-brand-terracotta" href="#">سياسة الخصوصية</a>
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
